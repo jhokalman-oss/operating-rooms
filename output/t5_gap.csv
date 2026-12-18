@@ -1,0 +1,13 @@
+term,value
+n instances,240
+mean OPT unconstrained (min),75.6
+mean OPT constrained (min),371.4
+mean BDI (min),427.2
+total gap BDI - OPT unconstr (min),351.6
+stability premium OPT_constr - OPT_unconstr (min),295.9
+stability share of total gap (%),84.1
+mechanism gap BDI - OPT_constr (min),55.7
+mechanism share of total gap (%),15.9
+share instances BDI = OPT_constr (%),5.0
+mean gap of IAC-RS vs OPT_constr (min),-210.6
+mean gap of SRPT vs OPT_constr (min),-0.2

@@ -1,0 +1,13 @@
+policy,key,mean_ms,max_ms
+Append (no insertion),APP,0.03,0.1
+Insert-after-current,IAC,0.04,0.1
+Resequence + insert-after-current,IAC-RS,0.06,0.1
+BDI (proposed),BDI,0.06,0.1
+Resequence + BDI,BDI-RS,0.08,0.1
+Emergency-first,EF,0.04,0.1
+FCFS,FCFS,0.04,0.0
+SPT,SPT,0.12,2.4
+LPT,LPT,0.15,2.7
+SRPT insertion,SRPT,0.02,0.0
+Genetic algorithm,GA,219.95,433.1
+Simulation-based optimisation,SBO,63.56,115.1

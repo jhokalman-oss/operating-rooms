@@ -1,0 +1,8 @@
+stat,value
+instances,200
+mean capture,0.482
+median capture,0.698
+10th percentile,0.0
+share capture >= 0.9 (%),37.0
+share capture >= 0.5 (%),51.0
+share capture < 0 (%)  (BDI worse than append),0.0

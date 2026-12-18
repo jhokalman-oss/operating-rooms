@@ -1,0 +1,12 @@
+comparison,p_Wmax,r_Wmax,p_cost,r_cost
+BDI vs Append (no insertion),2.56e-06,1.0,1.86e-09,1.0
+BDI vs Insert-after-current,1.86e-09,-1.0,1.86e-09,-1.0
+BDI vs Resequence + insert-after-current,1.86e-09,-1.0,2.71e-01,0.234
+BDI vs Resequence + BDI,2.43e-04,0.84,1.86e-09,1.0
+BDI vs Emergency-first,1.86e-09,-1.0,1.86e-09,1.0
+BDI vs FCFS,1.86e-08,0.978,1.86e-09,1.0
+BDI vs SPT,1.64e-07,0.944,1.86e-09,1.0
+BDI vs LPT,6.15e-08,0.961,1.86e-09,1.0
+BDI vs SRPT insertion,4.56e-01,0.159,6.08e-04,-0.686
+BDI vs Genetic algorithm,2.61e-08,-0.974,1.86e-09,1.0
+BDI vs Simulation-based optimisation,1.64e-07,-0.944,5.59e-09,0.991

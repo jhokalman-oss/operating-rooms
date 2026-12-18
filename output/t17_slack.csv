@@ -1,0 +1,14 @@
+panel,setting,idle_min,mean_admitted_min,max_admitted_min,cap_min,share_over_cap_pct,rooms
+A,elective load 1.00,0.0,32.8,149.7,150.0,0.0,600
+A,elective load 0.95,24.0,31.7,149.7,150.0,0.0,600
+A,elective load 0.90,48.0,28.7,149.8,150.0,0.0,600
+A,elective load 0.85,72.0,27.2,149.8,150.0,0.0,600
+B,room opens 0 min late,0,53.8,149.4,150,0.0,300
+B,room opens 30 min late,30,55.7,149.4,180,0.0,300
+B,room opens 60 min late,60,60.1,172.4,210,0.0,300
+B,room opens 90 min late,90,64.7,209.4,240,0.0,300
+C,"gap 0 min, arrival 10 min, case 140 min",0,140.0,140.0,150,,1
+C,"gap 0 min, arrival 10 min, case 170 min",0,0,0,150,,1
+C,"gap 120 min, arrival 10 min, case 170 min",120,170.0,170.0,270,,1
+C,"gap 120 min, arrival 10 min, case 220 min",120,220.0,220.0,270,,1
+C,"gap 120 min, arrival 10 min, case 280 min",120,0,0,270,,1

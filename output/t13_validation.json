@@ -1,0 +1,27 @@
+{
+ "days": 1200,
+ "mean_arrivals": 2.203,
+ "chi2": 5.14,
+ "p_chi": 0.642,
+ "ks_emg": 0.012,
+ "p_ks_emg": 0.791,
+ "ks_elec": 0.081,
+ "p_ks_elec": 0.0,
+ "mean_load": 307.9,
+ "target_load": 312.0,
+ "rel_err_load_pct": -1.3,
+ "p875": 616.7,
+ "ci_mean": [
+  293.0,
+  323.4
+ ],
+ "ci_p875": [
+  590.6,
+  641.1
+ ],
+ "emg_median": 82.0,
+ "emg_p90": 274.0,
+ "emg_mean": 118.7,
+ "elec_mean": 80.3,
+ "elec_cv": 0.576
+}

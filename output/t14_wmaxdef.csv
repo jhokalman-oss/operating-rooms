@@ -1,0 +1,4 @@
+policy,Wmax_all_h,Wmax_emg_only_h,Wmax_urg_only_h,urg_is_max_pct
+Append,5.98,4.51,2.88,39.3
+BDI,3.02,2.18,1.29,28.0
+Insert-after-current,0.79,0.57,0.37,34.7
